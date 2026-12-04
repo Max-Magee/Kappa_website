@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Kappa Bar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="stripe s1"></div>
+    <div class="stripe s2"></div>
+    <div class="stripe s3"></div>
+    <div class="sidebar"></div>
+    <div class="ghost" id="ghost">home</div>
+    <div class="band"></div>
+
+    <svg class="logo" viewBox="0 0 220 180" aria-label="Kappa Bar logo" role="img">
+      <circle cx="155" cy="62" r="32" fill="#fff" />
+      <path d="M30 118A88 88 0 0 0 205 50" fill="none" stroke="#fff" stroke-width="16" />
+      <g transform="rotate(-28 75 88)" fill="#fff">
+        <rect x="40" y="81" width="70" height="15" />
+        <rect x="68" y="52" width="15" height="70" />
+      </g>
+    </svg>
+    <a class="brand" href="#home" data-go="home">kappa bar</a>
+
+    <a class="btn lime big book" href="#"
+      ><span class="face"><span>book table</span></span></a
+    >
+
+    <nav class="menu" aria-label="Main">
+      <button class="btn side" data-go="home">
+        <span class="face"><span>home</span></span>
+      </button>
+      <button class="btn side" data-go="menu">
+        <span class="face"><span>menu</span></span>
+      </button>
+      <button class="btn side" data-go="events">
+        <span class="face"><span>events</span></span>
+      </button>
+      <button class="btn side" data-go="contact">
+        <span class="face"><span>contact</span></span>
+      </button>
+    </nav>
+
+    <main class="panel" id="panel" aria-live="polite">
+      <div class="herobox" aria-hidden="true">
+        <div class="tag t1">Where pixels</div>
+        <div class="tag t2">meet cocktails</div>
+      </div>
+      <div class="inner">
+        <h1>Gaming &amp; Esport</h1>
+        <p class="c">“We don’t stop playing because we grow old; we grow old because we stop playing.”</p>
+        <p>Uden gaming og esports ville Kappa Bar aldrig have set dagens lys, og derfor er dette citat vores ledestjerne.</p>
+        <p>Hos Kappa Bar tilbyder vi alle slags spil og gaming oplevelser. Fra konsoller spækket med spil til bord- og brætspil til en afslappende aften fyldt med glæde og latter – Kappa Bar er gaming.</p>
+        <p>Mange af vores borde er udstyret med konsoller til at garantere dig en uforglemmelig oplevelse fyldt med sjov og latter. Når du booker et bord, kan du vælge din foretrukne konsol.</p>
+
+        <div class="games">
+          <small>Tilgængelige spil:</small>
+          <div class="list">
+            <button class="btn side mini">
+              <span class="face"><span>boardgames</span></span>
+            </button>
+            <button class="btn side mini">
+              <span class="face"><span>playstation games</span></span>
+            </button>
+            <button class="btn side mini">
+              <span class="face"><span>nintendo switch games</span></span>
+            </button>
+          </div>
+          <img src="images/game.png" alt="Gæster vælger spil på en skærm" />
+        </div>
+
+        <p>
+          Vil du se dagens esports kampe eller booke et bord for at følge en bestemt turnering? På vores skærme viser vi altid det, vores gæster har interesse for at se, og kunne følge med i de største turneringer og de vigtigste kampe. Af og til får
+          vi også forespørgsler på at vise mindre events og kampe med deltagelse af vores gæsters venner. Hos Kappa Bar er alting muligt.
+        </p>
+        <a class="btn lime big" href="#" data-go="events"
+          ><span class="face"><span>events</span></span></a
+        >
+
+        <h2>Social gaming bar</h2>
+        <img class="wide" src="images/toast.png" alt="Skål med rødvin" />
+        <p class="c">Kappa elsker mad. Mad er sjovt.</p>
+        <p class="c">
+          Derfor tilbyder vi uhøjtideligt og ukonventionelt streetfood produceret med dyb respekt for råvarernes kvalitet og bæredygtighed. Vi gør os umage med at holde høje standarder sammen med et unikt udvalg af hver enkelt ingrediens.
+        </p>
+
+        <div class="two">
+          <div>
+            <h3>Sulten?</h3>
+            <p>Hos Kappa Bar kan du nyde klassisk mad som burgers eller sandwiches – eller step up med vores sharing-deals, som er perfekte til at dele med dine venner.</p>
+          </div>
+          <div>
+            <h3>Tørstig?</h3>
+            <p>
+              Her bliver du ikke skuffet. Vi har et stort udvalg af øl, vine og non-alkoholiske muligheder. Og selvfølgelig serverer vi alle de klassiske coctails, men hvis du leder efter noget helt specielt, kan vi kraftigt anbefale vores signatur
+              coctails.
+            </p>
+          </div>
+        </div>
+        <a class="btn lime big" href="#"
+          ><span class="face"><span>se menukort</span></span></a
+        >
+      </div>
+    </main>
+
+    <div class="swatches" role="group" aria-label="Farvetema">
+      <button class="sw" data-theme="orange" style="background: #d9a566" aria-label="Orange tema"></button>
+      <button class="sw" data-theme="red" style="background: #db6565" aria-label="Rødt tema"></button>
+      <button class="sw" data-theme="blue" style="background: #6495d4" aria-label="Blåt tema"></button>
+      <button class="sw" data-theme="purple" style="background: #a064d6" aria-label="Lilla tema" aria-pressed="true"></button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
