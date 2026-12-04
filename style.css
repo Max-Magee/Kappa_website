@@ -16,7 +16,7 @@
   --c6: #e6c8ff;
   --font-ui: "Halo", system-ui, sans-serif;
   --font-px: "Librium", "Courier New", monospace;
-  --hero: url(/images/hero.png);
+  --hero: url(images/hero.png);
   --font-body: "Baloo 2", system-ui, sans-serif;
   --sb: clamp(150px, 18vw, 260px); /* sidebar width */
   --top: 100px; /* top bar height */
@@ -256,11 +256,12 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-
+  margin-left: 200px;
   color: #fff;
 
-  font-family: var(--font-px);
-  font-size: 4.8cqw;
+  font-family: var(--font-ui);
+  -webkit-text-stroke: 5px var(--c1);
+  font-size: 7cqw;
   line-height: 1;
   white-space: nowrap;
   transition: background 0.4s;
